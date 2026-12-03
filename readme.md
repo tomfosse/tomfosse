@@ -49,6 +49,7 @@ then the containerization, deployment and infrastructure that keep them running.
       <h3>🛠️ Scheduling for tradespeople</h3>
       <p>Job management for tradespeople and small businesses: appointments, team schedules and customer records.</p>
       <p>
+        <a href="https://tradespeople.freelance.tomfosse.com">🌐 Demo</a> ·
         <a href="https://github.com/tomfosse/scheduling-for-tradespeople#installation">💻 Code & setup</a>
       </p>
     </td>
