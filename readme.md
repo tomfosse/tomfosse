@@ -1,88 +1,144 @@
-# Hi, I'm Tom 👋
+<div align="center">
 
-### Backend · DevOps · Infrastructure
+# Salut, moi c'est Tom 👋
 
-I'm a **2nd-year Computer Science student at Epitech Rennes**, enrolled in the **5-year Programme Grande École**.
+**Développeur Full-stack & DevOps · Étudiant à Epitech Rennes**
 
-I'm particularly interested in **Backend Engineering, DevOps and Infrastructure**. I enjoy understanding the full lifecycle of an application from backend development to containerization, deployment and infrastructure.
+J'aime construire une application de bout en bout : l'interface, l'API, la base de données,<br>
+puis la conteneurisation, le déploiement et l'infrastructure qui la font tourner.
 
-During my professional experience, I worked with **Kubernetes, Argo CD, Docker and Ansible**, which strengthened my interest in **cloud-native infrastructure, GitOps and DevOps engineering**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tom_Fossé-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomfosse/)
+![Rennes](https://img.shields.io/badge/📍_Rennes-France-1f2937?style=for-the-badge)
+![Freelance](https://img.shields.io/badge/Freelance-Disponible-22c55e?style=for-the-badge)
+
+</div>
 
 ---
 
-## ⚙️ What I work with
+## 🧑‍💻 À propos
 
-### ☁️ DevOps & Infrastructure
+- 🎓 En **2ᵉ année du Programme Grande École d'Epitech** (cursus en 5 ans) à Rennes
+- 💼 **Développeur freelance** : applications web et outils métier, de la maquette à la mise en production
+- ☸️ Expérience professionnelle avec **Kubernetes, Argo CD, Docker et Ansible**
+- 🌱 Centres d'intérêt : **backend, cloud-native, GitOps et automatisation de l'infrastructure**
+- 💬 Ouvert aux missions freelance et aux échanges techniques : [écris-moi sur LinkedIn](https://www.linkedin.com/in/tomfosse/)
+
+---
+
+## 🚀 Projets à la une
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🏠 Rent Manager</h3>
+      <p>Tableau de bord pour les hôtes Airbnb : réservations, revenus, dépenses et taux d'occupation réunis au même endroit.</p>
+      <p>
+        <a href="https://rent-manager.freelance.tomfosse.com">🌐 Démo</a> ·
+        <a href="https://github.com/tomfosse/airbnb-rent-dashboard">💻 Code</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🚕 Cab Manager</h3>
+      <p>Plateforme pour coopératives de taxis : interfaces passager, chauffeur et gestionnaire pour réserver, répartir et suivre les courses en temps réel.</p>
+      <p>
+        <a href="https://cab-manager.freelance.tomfosse.com">🌐 Démo</a> ·
+        <a href="https://github.com/tomfosse/cab-manager">💻 Code</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛠️ Planning pour artisans</h3>
+      <p>Gestion des interventions pour artisans et petites entreprises : rendez-vous, plannings d'équipe et fiches clients.</p>
+      <p>
+        <a href="https://github.com/tomfosse/scheduling-for-tradespeople#installation">💻 Code & installation</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+### 🎓 Projets Epitech
+
+| Projet | Description | Stack |
+| --- | --- | --- |
+| **Epytodo** | API REST de gestion de tâches avec authentification | TypeScript · SQL |
+| **Chocolatine** | Pipelines CI/CD automatisés | GitHub Actions |
+| **Duo Stumper** | Défis intensifs d'algorithmique en binôme | C |
+
+---
+
+## 🛠️ Ma stack
+
+**☁️ DevOps & Infrastructure**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 
-Containerization, orchestration and deployment are the areas I'm particularly interested in.  
-I've worked with **Docker, Kubernetes and Argo CD** in a professional environment and enjoy exploring **GitOps, CI/CD and infrastructure automation**.
-
----
-
-### ⚙️ Backend & Databases
+**⚙️ Backend & Bases de données**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=database&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 
-I enjoy building **backend services, REST APIs and database-driven applications**, with a particular interest in backend architecture and the infrastructure supporting it.
+**💻 Web & Mobile**
 
----
-
-### 💻 Web & Mobile Development
-
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-I've also worked on **web and cross-platform applications** using Next.js, HTML/CSS and Flutter.
+**🧠 Systèmes & bas niveau**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Criterion](https://img.shields.io/badge/Criterion-Tests_unitaires-555555?style=flat-square)
+![SFML](https://img.shields.io/badge/SFML-8CC445?style=flat-square&logo=sfml&logoColor=white)
+![Unix](https://img.shields.io/badge/Unix-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ---
 
-### 🧠 Systems, C & Graphics
+## 💡 Ce que je peux faire pour toi
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Criterion](https://img.shields.io/badge/Criterion-Testing-555555?style=flat-square)
-![SFML](https://img.shields.io/badge/SFML-8CC445?style=flat-square&logo=sfml&logoColor=white)
-![CSFML](https://img.shields.io/badge/CSFML-C-8CC445?style=flat-square)
-
-Through Epitech's project-based curriculum, I work extensively with **C, Unix environments, algorithms, memory management and low-level programming**.
-
-I've also used **Criterion** for unit testing and **SFML / CSFML** for graphical projects.
+| | |
+| --- | --- |
+| 🖥️ **Full-stack** | Interfaces web, logique métier et données avec React, Next.js, TypeScript et PostgreSQL |
+| 🔌 **API** | Conception d'API REST, authentification, intégration de services tiers |
+| 🤖 **Automatisation** | Scripts, tests automatisés et pipelines CI/CD avec GitHub Actions |
+| ☸️ **DevOps** | Conteneurisation Docker, déploiement Kubernetes, GitOps avec Argo CD, infra avec Ansible |
 
 ---
 
 ## 🎓 Epitech
 
-**Programme Grande École · 2nd Year · Rennes 🇫🇷**
+**Programme Grande École · 2ᵉ année · Rennes 🇫🇷**
 
-Epitech's curriculum is based on **project-based learning and technical autonomy**. Through intensive projects, I develop skills in software engineering, low-level programming, algorithms, Unix systems, teamwork and problem solving.
-
-Some of my pinned projects:
-
-- **Epytodo** — REST API, authentication, SQL & TypeScript
-- **Chocolatine** — CI/CD pipelines with GitHub Actions
-- **Duo Stumper** — Intensive C & algorithmic challenges
+Une pédagogie par projets, fondée sur l'autonomie technique : programmation bas niveau en C, algorithmique, gestion mémoire, systèmes Unix, tests unitaires avec Criterion, projets graphiques en SFML/CSFML, et beaucoup de travail en équipe.
 
 ---
 
+## 📊 Stats GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tomfosse&show_icons=true&hide_border=true&count_private=true" alt="Stats GitHub de Tom" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tomfosse&layout=compact&hide_border=true" alt="Langages les plus utilisés" />
+
+</div>
+
+---
 
 <div align="center">
 
 **Build · Automate · Deploy · Operate**
 
-📍 Rennes, France · 🎓 Epitech PGE
+📍 Rennes, France · 🎓 Epitech PGE · 💼 Freelance
+
+⭐ Merci de ta visite !
 
 </div>
