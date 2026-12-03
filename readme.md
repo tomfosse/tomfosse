@@ -59,14 +59,6 @@ then the containerization, deployment and infrastructure that keep them running.
   </tr>
 </table>
 
-### 🎓 Epitech projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| **Epytodo** | Task management REST API with authentication | TypeScript · SQL |
-| **Chocolatine** | Automated CI/CD pipelines | GitHub Actions |
-| **Duo Stumper** | Intensive pair-programming algorithm challenges | C |
-
 ---
 
 ## 🛠️ Tech stack
