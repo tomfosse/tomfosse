@@ -25,7 +25,7 @@ then the containerization, deployment and infrastructure that keep them running.
 
 ---
 
-## 🚀 Featured web projects
+## 🚀 Featured Web Applications
 
 Full-stack web applications, each deployed with a live demo you can try in your browser.
 
