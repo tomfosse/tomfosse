@@ -30,6 +30,7 @@ then the containerization, deployment and infrastructure that keep them running.
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://rent-manager.freelance.tomfosse.com"><img src="assets/rent-manager.png" alt="Rent Manager screenshot" width="100%"></a>
       <h3>🏠 Rent Manager</h3>
       <p>Dashboard for Airbnb hosts: bookings, revenue, expenses and occupancy rate, all in one place.</p>
       <p>
@@ -38,6 +39,7 @@ then the containerization, deployment and infrastructure that keep them running.
       </p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://cab-manager.freelance.tomfosse.com"><img src="assets/cab-manager.png" alt="Cab Manager screenshot" width="100%"></a>
       <h3>🚕 Cab Manager</h3>
       <p>Platform for taxi cooperatives: passenger, driver and manager interfaces to book, dispatch and track rides in real time.</p>
       <p>
@@ -46,6 +48,7 @@ then the containerization, deployment and infrastructure that keep them running.
       </p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://tradespeople.freelance.tomfosse.com"><img src="assets/tradespeople.png" alt="Scheduling for tradespeople screenshot" width="100%"></a>
       <h3>🛠️ Scheduling for tradespeople</h3>
       <p>Job management for tradespeople and small businesses: appointments, team schedules and customer records.</p>
       <p>
