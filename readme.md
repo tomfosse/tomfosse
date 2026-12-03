@@ -122,17 +122,6 @@ Une pédagogie par projets, fondée sur l'autonomie technique : programmation ba
 
 ---
 
-## 📊 Stats GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tomfosse&show_icons=true&hide_border=true&count_private=true" alt="Stats GitHub de Tom" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tomfosse&layout=compact&hide_border=true" alt="Langages les plus utilisés" />
-
-</div>
-
----
-
 <div align="center">
 
 **Build · Automate · Deploy · Operate**
