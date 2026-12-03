@@ -25,14 +25,16 @@ then the containerization, deployment and infrastructure that keep them running.
 
 ---
 
-## 🚀 Featured projects
+## 🚀 Featured web projects
+
+Full-stack web applications, each deployed with a live demo you can try in your browser.
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <a href="https://rent-manager.freelance.tomfosse.com"><img src="assets/rent-manager.png" alt="Rent Manager screenshot" width="100%"></a>
       <h3>🏠 Rent Manager</h3>
-      <p>Dashboard for Airbnb hosts: bookings, revenue, expenses and occupancy rate, all in one place.</p>
+      <p>Web dashboard for Airbnb hosts: bookings, revenue, expenses and occupancy rate, all in one place.</p>
       <p>
         <a href="https://rent-manager.freelance.tomfosse.com">🌐 Demo</a> ·
         <a href="https://github.com/tomfosse/airbnb-rent-dashboard">💻 Code</a>
@@ -41,7 +43,7 @@ then the containerization, deployment and infrastructure that keep them running.
     <td width="33%" valign="top">
       <a href="https://cab-manager.freelance.tomfosse.com"><img src="assets/cab-manager.png" alt="Cab Manager screenshot" width="100%"></a>
       <h3>🚕 Cab Manager</h3>
-      <p>Platform for taxi cooperatives: passenger, driver and manager interfaces to book, dispatch and track rides in real time.</p>
+      <p>Web platform for taxi cooperatives: passenger, driver and manager interfaces to book, dispatch and track rides in real time.</p>
       <p>
         <a href="https://cab-manager.freelance.tomfosse.com">🌐 Demo</a> ·
         <a href="https://github.com/tomfosse/cab-manager">💻 Code</a>
@@ -50,7 +52,7 @@ then the containerization, deployment and infrastructure that keep them running.
     <td width="33%" valign="top">
       <a href="https://tradespeople.freelance.tomfosse.com"><img src="assets/tradespeople.png" alt="Scheduling for tradespeople screenshot" width="100%"></a>
       <h3>🛠️ Scheduling for tradespeople</h3>
-      <p>Job management for tradespeople and small businesses: appointments, team schedules and customer records.</p>
+      <p>Web app to manage jobs for tradespeople and small businesses: appointments, team schedules and customer records.</p>
       <p>
         <a href="https://tradespeople.freelance.tomfosse.com">🌐 Demo</a> ·
         <a href="https://github.com/tomfosse/scheduling-for-tradespeople#installation">💻 Code & setup</a>
