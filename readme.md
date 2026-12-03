@@ -1,71 +1,71 @@
 <div align="center">
 
-# Salut, moi c'est Tom 👋
+# Hi, I'm Tom 👋
 
-**Développeur Full-stack & DevOps · Étudiant à Epitech Rennes**
+**Full-stack & DevOps Developer · Student at Epitech Rennes**
 
-J'aime construire une application de bout en bout : l'interface, l'API, la base de données,<br>
-puis la conteneurisation, le déploiement et l'infrastructure qui la font tourner.
+I love building applications end to end: the interface, the API, the database,<br>
+then the containerization, deployment and infrastructure that keep them running.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tom_Fossé-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomfosse/)
 ![Rennes](https://img.shields.io/badge/📍_Rennes-France-1f2937?style=for-the-badge)
-![Freelance](https://img.shields.io/badge/Freelance-Disponible-22c55e?style=for-the-badge)
+![Freelance](https://img.shields.io/badge/Freelance-Available-22c55e?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🧑‍💻 À propos
+## 🧑‍💻 About me
 
-- 🎓 En **2ᵉ année du Programme Grande École d'Epitech** (cursus en 5 ans) à Rennes
-- 💼 **Développeur freelance** : applications web et outils métier, de la maquette à la mise en production
-- ☸️ Expérience professionnelle avec **Kubernetes, Argo CD, Docker et Ansible**
-- 🌱 Centres d'intérêt : **backend, cloud-native, GitOps et automatisation de l'infrastructure**
-- 💬 Ouvert aux missions freelance et aux échanges techniques : [écris-moi sur LinkedIn](https://www.linkedin.com/in/tomfosse/)
+- 🎓 **2nd-year student in Epitech's Programme Grande École** (5-year program) in Rennes
+- 💼 **Freelance developer**: web applications and business tools, from mockup to production
+- ☸️ Professional experience with **Kubernetes, Argo CD, Docker and Ansible**
+- 🌱 Interested in **backend engineering, cloud-native, GitOps and infrastructure automation**
+- 💬 Open to freelance projects and tech chats: [reach out on LinkedIn](https://www.linkedin.com/in/tomfosse/)
 
 ---
 
-## 🚀 Projets à la une
+## 🚀 Featured projects
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3>🏠 Rent Manager</h3>
-      <p>Tableau de bord pour les hôtes Airbnb : réservations, revenus, dépenses et taux d'occupation réunis au même endroit.</p>
+      <p>Dashboard for Airbnb hosts: bookings, revenue, expenses and occupancy rate, all in one place.</p>
       <p>
-        <a href="https://rent-manager.freelance.tomfosse.com">🌐 Démo</a> ·
+        <a href="https://rent-manager.freelance.tomfosse.com">🌐 Demo</a> ·
         <a href="https://github.com/tomfosse/airbnb-rent-dashboard">💻 Code</a>
       </p>
     </td>
     <td width="33%" valign="top">
       <h3>🚕 Cab Manager</h3>
-      <p>Plateforme pour coopératives de taxis : interfaces passager, chauffeur et gestionnaire pour réserver, répartir et suivre les courses en temps réel.</p>
+      <p>Platform for taxi cooperatives: passenger, driver and manager interfaces to book, dispatch and track rides in real time.</p>
       <p>
-        <a href="https://cab-manager.freelance.tomfosse.com">🌐 Démo</a> ·
+        <a href="https://cab-manager.freelance.tomfosse.com">🌐 Demo</a> ·
         <a href="https://github.com/tomfosse/cab-manager">💻 Code</a>
       </p>
     </td>
     <td width="33%" valign="top">
-      <h3>🛠️ Planning pour artisans</h3>
-      <p>Gestion des interventions pour artisans et petites entreprises : rendez-vous, plannings d'équipe et fiches clients.</p>
+      <h3>🛠️ Scheduling for tradespeople</h3>
+      <p>Job management for tradespeople and small businesses: appointments, team schedules and customer records.</p>
       <p>
-        <a href="https://github.com/tomfosse/scheduling-for-tradespeople#installation">💻 Code & installation</a>
+        <a href="https://github.com/tomfosse/scheduling-for-tradespeople#installation">💻 Code & setup</a>
       </p>
     </td>
   </tr>
 </table>
 
-### 🎓 Projets Epitech
+### 🎓 Epitech projects
 
-| Projet | Description | Stack |
+| Project | Description | Stack |
 | --- | --- | --- |
-| **Epytodo** | API REST de gestion de tâches avec authentification | TypeScript · SQL |
-| **Chocolatine** | Pipelines CI/CD automatisés | GitHub Actions |
-| **Duo Stumper** | Défis intensifs d'algorithmique en binôme | C |
+| **Epytodo** | Task management REST API with authentication | TypeScript · SQL |
+| **Chocolatine** | Automated CI/CD pipelines | GitHub Actions |
+| **Duo Stumper** | Intensive pair-programming algorithm challenges | C |
 
 ---
 
-## 🛠️ Ma stack
+## 🛠️ Tech stack
 
 **☁️ DevOps & Infrastructure**
 
@@ -76,7 +76,7 @@ puis la conteneurisation, le déploiement et l'infrastructure qui la font tourne
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**⚙️ Backend & Bases de données**
+**⚙️ Backend & Databases**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -94,31 +94,31 @@ puis la conteneurisation, le déploiement et l'infrastructure qui la font tourne
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-**🧠 Systèmes & bas niveau**
+**🧠 Systems & low-level**
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Criterion](https://img.shields.io/badge/Criterion-Tests_unitaires-555555?style=flat-square)
+![Criterion](https://img.shields.io/badge/Criterion-Unit_testing-555555?style=flat-square)
 ![SFML](https://img.shields.io/badge/SFML-8CC445?style=flat-square&logo=sfml&logoColor=white)
 ![Unix](https://img.shields.io/badge/Unix-Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ---
 
-## 💡 Ce que je peux faire pour toi
+## 💡 What I can do for you
 
 | | |
 | --- | --- |
-| 🖥️ **Full-stack** | Interfaces web, logique métier et données avec React, Next.js, TypeScript et PostgreSQL |
-| 🔌 **API** | Conception d'API REST, authentification, intégration de services tiers |
-| 🤖 **Automatisation** | Scripts, tests automatisés et pipelines CI/CD avec GitHub Actions |
-| ☸️ **DevOps** | Conteneurisation Docker, déploiement Kubernetes, GitOps avec Argo CD, infra avec Ansible |
+| 🖥️ **Full-stack** | Web interfaces, business logic and data with React, Next.js, TypeScript and PostgreSQL |
+| 🔌 **APIs** | REST API design, authentication, third-party service integration |
+| 🤖 **Automation** | Scripts, automated testing and CI/CD pipelines with GitHub Actions |
+| ☸️ **DevOps** | Docker containerization, Kubernetes deployment, GitOps with Argo CD, infrastructure with Ansible |
 
 ---
 
 ## 🎓 Epitech
 
-**Programme Grande École · 2ᵉ année · Rennes 🇫🇷**
+**Programme Grande École · 2nd year · Rennes 🇫🇷**
 
-Une pédagogie par projets, fondée sur l'autonomie technique : programmation bas niveau en C, algorithmique, gestion mémoire, systèmes Unix, tests unitaires avec Criterion, projets graphiques en SFML/CSFML, et beaucoup de travail en équipe.
+A project-based curriculum built on technical autonomy: low-level C programming, algorithms, memory management, Unix systems, unit testing with Criterion, graphical projects with SFML/CSFML, and plenty of teamwork.
 
 ---
 
@@ -128,6 +128,6 @@ Une pédagogie par projets, fondée sur l'autonomie technique : programmation ba
 
 📍 Rennes, France · 🎓 Epitech PGE · 💼 Freelance
 
-⭐ Merci de ta visite !
+⭐ Thanks for stopping by!
 
 </div>
