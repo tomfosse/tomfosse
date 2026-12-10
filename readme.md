@@ -101,17 +101,6 @@ Projects I designed, built and deployed end to end, each with a live demo you ca
 
 ---
 
-## 💡 What I can do for you
-
-| | |
-| --- | --- |
-| 🖥️ **Full-stack** | Web interfaces, business logic and data with React, Next.js, TypeScript and PostgreSQL |
-| 🔌 **APIs** | REST API design, authentication, third-party service integration |
-| 🤖 **Automation** | Scripts, automated testing and CI/CD pipelines with GitHub Actions |
-| ☸️ **DevOps** | Docker containerization, Kubernetes deployment, GitOps with Argo CD, infrastructure with Ansible |
-
----
-
 ## 🎓 Epitech
 
 **Programme Grande École · 2nd year · Rennes 🇫🇷**
