@@ -25,7 +25,7 @@ then the containerization, deployment and infrastructure that keep them running.
 
 ---
 
-## 🚀 Portfolio
+## 🚀 Portfolio free-lance
 
 Projects I designed, built and deployed end to end, each with a live demo you can try in your browser.
 
