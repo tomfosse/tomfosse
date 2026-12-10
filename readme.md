@@ -25,11 +25,22 @@ then the containerization, deployment and infrastructure that keep them running.
 
 ---
 
-## 🚀 Featured Web Applications
+## 🚀 Portfolio
 
-Full-stack web applications, each deployed with a live demo you can try in your browser.
+Projects I designed, built and deployed end to end, each with a live demo you can try in your browser.
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://ai-support.freelance.tomfosse.com"><img src="assets/ai-support-desk.png" alt="AI Support Desk n8n workflow screenshot" width="100%"></a>
+      <h3>🤖 AI Support Desk</h3>
+      <p>AI customer support automated with n8n and Claude: every email is triaged, answered with a draft grounded in real orders and policies, then sent automatically or approved by a human depending on business guardrails.</p>
+      <p>
+        <a href="https://ai-support.freelance.tomfosse.com">🌐 Demo</a> ·
+        <a href="https://github.com/tomfosse/ai-support-desk">💻 Code</a>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://cab-manager.freelance.tomfosse.com"><img src="assets/cab-manager.png" alt="Cab Manager screenshot" width="100%"></a>
