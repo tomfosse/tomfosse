@@ -32,7 +32,7 @@ Projects I designed, built and deployed end to end, each with a live demo you ca
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://ai-support.freelance.tomfosse.com"><img src="assets/ai-support-desk.png" alt="AI Support Desk n8n workflow screenshot" width="100%"></a>
+      <a href="https://ai-support.freelance.tomfosse.com"><img src="assets/ai-support-desk-workflow.png" alt="AI Support Desk: n8n triage and draft workflow" width="100%"></a>
       <h3>🤖 AI Support Desk</h3>
       <p>AI customer support automated with n8n and Claude: every email is triaged, answered with a draft grounded in real orders, then sent automatically or approved by a human.</p>
       <p>
@@ -41,7 +41,7 @@ Projects I designed, built and deployed end to end, each with a live demo you ca
       </p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://leads.freelance.tomfosse.com"><img src="assets/sales-lead-pipeline.jpg" alt="Sales Lead Pipeline screenshot" width="100%"></a>
+      <a href="https://leads.freelance.tomfosse.com"><img src="assets/sales-lead-pipeline-workflow.png" alt="Sales Lead Pipeline: n8n HubSpot sync workflow" width="100%"></a>
       <h3>🎯 Sales Lead Pipeline</h3>
       <p>Lead qualification with n8n and Claude: every inbound lead is deduplicated, enriched, scored with its reasons, synced to HubSpot and handed to the right rep with a draft.</p>
       <p>
@@ -50,7 +50,7 @@ Projects I designed, built and deployed end to end, each with a live demo you ca
       </p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://help-agent.freelance.tomfosse.com"><img src="assets/support-rag-agent.jpg" alt="Support RAG Agent screenshot" width="100%"></a>
+      <a href="https://help-agent.freelance.tomfosse.com"><img src="assets/support-rag-agent-workflow.png" alt="Support RAG Agent: n8n ticket intake workflow" width="100%"></a>
       <h3>📚 Support RAG Agent</h3>
       <p>Support assistant with n8n, Qdrant and Claude: each Zendesk ticket gets a draft that cites the approved help center, checked in code and reviewed by an agent.</p>
       <p>
