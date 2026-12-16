@@ -41,6 +41,25 @@ Projects I designed, built and deployed end to end, each with a live demo you ca
       </p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://leads.freelance.tomfosse.com"><img src="assets/sales-lead-pipeline.jpg" alt="Sales Lead Pipeline screenshot" width="100%"></a>
+      <h3>🎯 Sales Lead Pipeline</h3>
+      <p>Lead qualification with n8n and Claude: every inbound lead is deduplicated, enriched, scored with its reasons, synced to HubSpot and handed to the right rep with a draft.</p>
+      <p>
+        <a href="https://leads.freelance.tomfosse.com">🌐 Demo</a> ·
+        <a href="https://github.com/tomfosse/sales-lead-pipeline">💻 Code</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://help-agent.freelance.tomfosse.com"><img src="assets/support-rag-agent.jpg" alt="Support RAG Agent screenshot" width="100%"></a>
+      <h3>📚 Support RAG Agent</h3>
+      <p>Support assistant with n8n, Qdrant and Claude: each Zendesk ticket gets a draft that cites the approved help center, checked in code and reviewed by an agent.</p>
+      <p>
+        <a href="https://help-agent.freelance.tomfosse.com">🌐 Demo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://cab-manager.freelance.tomfosse.com"><img src="assets/cab-manager.png" alt="Cab Manager screenshot" width="100%"></a>
       <h3>🚕 Cab Manager</h3>
       <p>Web platform for taxi cooperatives: passenger, driver and manager interfaces to book, dispatch and track rides in real time.</p>
@@ -58,6 +77,7 @@ Projects I designed, built and deployed end to end, each with a live demo you ca
         <a href="https://github.com/tomfosse/scheduling-for-tradespeople#installation">💻 Code & setup</a>
       </p>
     </td>
+    <td width="33%" valign="top"></td>
   </tr>
 </table>
 
